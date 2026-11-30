@@ -63,6 +63,7 @@ export default function seoPlugin() {
 
     transformIndexHtml(html) {
       const home = buildSeo({ page: 'home' });
+      if (html.includes(START)) return applySeo(html, home);
       return html.replace('<!--seo-head-->', headBlock(home)).replace('<!--seo-body-->', bodyBlock(home));
     },
 

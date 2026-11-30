@@ -1,4 +1,4 @@
-# robots.txt — https://www.wastecarelinks.com
+# robots.txt — https://waste-management-frontend-m9we.vercel.app
 # All search engines and social-preview bots may crawl the public site.
 
 User-agent: *
@@ -91,4 +91,4 @@ Allow: /
 Disallow: /admin
 Disallow: /admin/
 
-Sitemap: https://www.wastecarelinks.com/sitemap.xml
+Sitemap: https://waste-management-frontend-m9we.vercel.app/sitemap.xml
