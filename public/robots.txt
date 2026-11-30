@@ -1,4 +1,94 @@
+# robots.txt — https://www.wastecarelinks.com
+# All search engines and social-preview bots may crawl the public site.
+
 User-agent: *
 Allow: /
 Disallow: /admin
-Sitemap: https://YOUR-BACKEND-DOMAIN/api/seo/sitemap.xml
+Disallow: /admin/
+
+User-agent: Googlebot
+Allow: /
+Disallow: /admin
+Disallow: /admin/
+
+User-agent: Googlebot-Image
+Allow: /
+Disallow: /admin
+Disallow: /admin/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /admin
+Disallow: /admin/
+
+User-agent: DuckDuckBot
+Allow: /
+Disallow: /admin
+Disallow: /admin/
+
+User-agent: Slurp
+Allow: /
+Disallow: /admin
+Disallow: /admin/
+
+User-agent: Baiduspider
+Allow: /
+Disallow: /admin
+Disallow: /admin/
+
+User-agent: YandexBot
+Allow: /
+Disallow: /admin
+Disallow: /admin/
+
+User-agent: Applebot
+Allow: /
+Disallow: /admin
+Disallow: /admin/
+
+User-agent: facebookexternalhit
+Allow: /
+Disallow: /admin
+Disallow: /admin/
+
+User-agent: Facebot
+Allow: /
+Disallow: /admin
+Disallow: /admin/
+
+User-agent: Twitterbot
+Allow: /
+Disallow: /admin
+Disallow: /admin/
+
+User-agent: LinkedInBot
+Allow: /
+Disallow: /admin
+Disallow: /admin/
+
+User-agent: WhatsApp
+Allow: /
+Disallow: /admin
+Disallow: /admin/
+
+User-agent: TelegramBot
+Allow: /
+Disallow: /admin
+Disallow: /admin/
+
+User-agent: Slackbot
+Allow: /
+Disallow: /admin
+Disallow: /admin/
+
+User-agent: Pinterestbot
+Allow: /
+Disallow: /admin
+Disallow: /admin/
+
+User-agent: Discordbot
+Allow: /
+Disallow: /admin
+Disallow: /admin/
+
+Sitemap: https://www.wastecarelinks.com/sitemap.xml

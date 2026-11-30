@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://waste-management-frontend-m9we.vercel.app/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://waste-management-frontend-m9we.vercel.app/og-image.jpg</image:loc>
+      <image:title>Waste Care Links | Paper Shredding &amp; Recycling in Delhi</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://waste-management-frontend-m9we.vercel.app/about</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://waste-management-frontend-m9we.vercel.app/og-image.jpg</image:loc>
+      <image:title>About Waste Care Links | Responsible Waste Management</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://waste-management-frontend-m9we.vercel.app/services</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://waste-management-frontend-m9we.vercel.app/og-image.jpg</image:loc>
+      <image:title>Shredding &amp; Recycling Services in Delhi | Waste Care Links</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://waste-management-frontend-m9we.vercel.app/scrap-trading</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://waste-management-frontend-m9we.vercel.app/og-image.jpg</image:loc>
+      <image:title>Scrap Trading in Delhi | Recyclable Scrap Buyers &amp; Sellers</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://waste-management-frontend-m9we.vercel.app/contact</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://waste-management-frontend-m9we.vercel.app/og-image.jpg</image:loc>
+      <image:title>Contact Waste Care Links | Shredding &amp; Scrap Enquiries</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://waste-management-frontend-m9we.vercel.app/blog</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://waste-management-frontend-m9we.vercel.app/og-image.jpg</image:loc>
+      <image:title>Waste Management &amp; Recycling Blog | Waste Care Links</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://waste-management-frontend-m9we.vercel.app/services/paper-shredding</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://waste-management-frontend-m9we.vercel.app/og-image.jpg</image:loc>
+      <image:title>Paper Shredding Services in Delhi | Waste Care Links</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://waste-management-frontend-m9we.vercel.app/services/confidential-paper-destruction</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://waste-management-frontend-m9we.vercel.app/og-image.jpg</image:loc>
+      <image:title>Confidential Paper Destruction in Delhi | Waste Care Links</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://waste-management-frontend-m9we.vercel.app/services/old-data-shredding</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://waste-management-frontend-m9we.vercel.app/og-image.jpg</image:loc>
+      <image:title>Old Data &amp; Record Shredding Services | Waste Care Links</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://waste-management-frontend-m9we.vercel.app/services/data-media-destruction</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://waste-management-frontend-m9we.vercel.app/og-image.jpg</image:loc>
+      <image:title>Data &amp; Media Destruction Services | Waste Care Links</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://waste-management-frontend-m9we.vercel.app/services/paper-recycling</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://waste-management-frontend-m9we.vercel.app/og-image.jpg</image:loc>
+      <image:title>Paper Recycling Services in Delhi | Waste Care Links</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://waste-management-frontend-m9we.vercel.app/services/plastic-recycling</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://waste-management-frontend-m9we.vercel.app/og-image.jpg</image:loc>
+      <image:title>Plastic Recycling Services in Delhi | Waste Care Links</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://waste-management-frontend-m9we.vercel.app/services/e-waste-recycling</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://waste-management-frontend-m9we.vercel.app/og-image.jpg</image:loc>
+      <image:title>E-Waste Recycling Services in Delhi | Waste Care Links</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://waste-management-frontend-m9we.vercel.app/services/battery-recycling</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://waste-management-frontend-m9we.vercel.app/og-image.jpg</image:loc>
+      <image:title>Battery Recycling Services in Delhi | Waste Care Links</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://waste-management-frontend-m9we.vercel.app/services/industrial-scrap-recycling</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://waste-management-frontend-m9we.vercel.app/og-image.jpg</image:loc>
+      <image:title>Industrial Scrap Recycling in Delhi | Waste Care Links</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://waste-management-frontend-m9we.vercel.app/services/scrap-trading</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://waste-management-frontend-m9we.vercel.app/og-image.jpg</image:loc>
+      <image:title>All Kinds of Scrap Trading in Delhi | Waste Care Links</image:title>
+    </image:image>
+  </url>
+</urlset>

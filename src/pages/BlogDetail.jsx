@@ -8,6 +8,7 @@ import {
 } from "lucide-react";
 
 import SEO from "../components/SEO.jsx";
+import { blogSeoInput } from "../config/seo.js";
 import { apiRequest, imageUrl } from "../lib/api.js";
 
 export default function BlogDetail() {
@@ -56,6 +57,7 @@ export default function BlogDetail() {
   if (error || !post) {
     return (
       <div className="min-h-[60vh] flex flex-col items-center justify-center px-5 text-center">
+        <SEO page="notfound" />
         <span className="mb-5 grid h-16 w-16 place-items-center rounded-2xl bg-mist text-forest">
           <Leaf size={30} />
         </span>
@@ -77,49 +79,13 @@ export default function BlogDetail() {
     );
   }
 
-  const title = post.seo?.metaTitle || post.title;
-  const desc = post.seo?.metaDescription || post.excerpt;
-  const canonical = post.seo?.canonicalUrl || window.location.href;
   const cover = imageUrl(post.coverImage);
-
+  const seoInput = blogSeoInput(post, { cover, slug });
   const articleDate = post.publishedAt || post.createdAt;
-
-  const articleSchema = {
-    "@context": "https://schema.org",
-    "@type": "BlogPosting",
-    headline: post.title,
-    description: desc,
-    image: cover,
-    datePublished: articleDate,
-    dateModified: post.updatedAt || post.createdAt,
-    author: {
-      "@type": "Organization",
-      name: post.author || "Waste Care Links",
-    },
-    publisher: {
-      "@type": "Organization",
-      name: "Waste Care Links",
-    },
-    mainEntityOfPage: canonical,
-  };
 
   return (
     <>
-      <SEO
-        title={title}
-        description={desc}
-        image={cover}
-        canonical={canonical}
-        robots={post.seo?.robots || "index,follow"}
-        type="article"
-        keywords={post.seo?.keywords || []}
-        ogTitle={post.seo?.ogTitle}
-        ogDescription={post.seo?.ogDescription}
-      />
-
-      <script type="application/ld+json">
-        {JSON.stringify(articleSchema)}
-      </script>
+      <SEO {...seoInput} />
 
       {/* ARTICLE HERO */}
       <header className="relative overflow-hidden bg-forest">
