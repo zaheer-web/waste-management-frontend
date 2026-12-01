@@ -1,3 +1,4 @@
+
 name: Waste Care Links Frontend CI/CD
 
 on:
@@ -38,14 +39,21 @@ jobs:
 
             cd /var/www/wastecarelinks/frontend
 
-            echo "Pulling Latest Frontend Code..."
+            echo "Pulling Latest Code..."
 
             git fetch origin main
             git reset --hard origin/main
 
-            echo "Using GitHub Actions API URL..."
+            echo "========== FRONTEND ENV CHECK =========="
 
-            export VITE_API_URL
+            if [ -n "$VITE_API_URL" ]; then
+              echo "VITE_API_URL: $VITE_API_URL"
+            else
+              echo "ERROR: VITE_API_URL is missing!"
+              exit 1
+            fi
+
+            echo "========================================"
 
             echo "Installing Dependencies..."
 
@@ -57,13 +65,22 @@ jobs:
 
             echo "Building Frontend..."
 
+            export VITE_API_URL="$VITE_API_URL"
+
             npm run build
 
             echo "Checking Build Output..."
 
             test -d dist
 
-            echo "Frontend Build Successful!"
+            echo "Checking API URL in Production Build..."
+
+            if grep -R -F "$VITE_API_URL" dist/assets/ > /dev/null; then
+              echo "SUCCESS: Production build contains the correct API URL."
+            else
+              echo "ERROR: API URL not found in production build!"
+              exit 1
+            fi
 
             echo "Reloading Nginx..."
 
