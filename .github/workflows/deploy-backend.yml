@@ -14,7 +14,6 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-
       - name: Checkout Frontend Repository
         uses: actions/checkout@v4
 
@@ -33,6 +32,7 @@ jobs:
           envs: VITE_API_URL
 
           script: |
+            set -e
 
             echo "Starting Frontend Deployment..."
 
@@ -43,11 +43,9 @@ jobs:
             git fetch origin main
             git reset --hard origin/main
 
-            echo "Creating Production Environment..."
+            echo "Using GitHub Actions API URL..."
 
-            cat > .env.production <<EOF
-            VITE_API_URL=${VITE_API_URL}
-            EOF
+            export VITE_API_URL
 
             echo "Installing Dependencies..."
 
@@ -69,6 +67,7 @@ jobs:
 
             echo "Reloading Nginx..."
 
-            nginx -t && systemctl reload nginx
+            nginx -t
+            systemctl reload nginx
 
             echo "Frontend Deployment Completed Successfully!"
