@@ -1,7 +1,8 @@
 node_modules/
 dist/
+
 .env
-backend/.env
-backend/uploads/
-backend/data/
+.env.*
+!.env.example
+
 .DS_Store
