@@ -1,0 +1,74 @@
+name: Waste Care Links Frontend CI/CD
+
+on:
+  push:
+    branches:
+      - main
+
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    name: Deploy Frontend to Contabo VPS
+
+    runs-on: ubuntu-latest
+
+    steps:
+
+      - name: Checkout Frontend Repository
+        uses: actions/checkout@v4
+
+      - name: Deploy Frontend on Contabo
+        uses: appleboy/ssh-action@v1.2.2
+
+        env:
+          VITE_API_URL: ${{ secrets.VITE_API_URL }}
+
+        with:
+          host: ${{ secrets.HOST }}
+          username: ${{ secrets.USERNAME }}
+          password: ${{ secrets.PASSWORD }}
+          port: 22
+
+          envs: VITE_API_URL
+
+          script: |
+
+            echo "Starting Frontend Deployment..."
+
+            cd /var/www/wastecarelinks/frontend
+
+            echo "Pulling Latest Frontend Code..."
+
+            git fetch origin main
+            git reset --hard origin/main
+
+            echo "Creating Production Environment..."
+
+            cat > .env.production <<EOF
+            VITE_API_URL=${VITE_API_URL}
+            EOF
+
+            echo "Installing Dependencies..."
+
+            if [ -f package-lock.json ]; then
+              npm ci
+            else
+              npm install
+            fi
+
+            echo "Building Frontend..."
+
+            npm run build
+
+            echo "Checking Build Output..."
+
+            test -d dist
+
+            echo "Frontend Build Successful!"
+
+            echo "Reloading Nginx..."
+
+            nginx -t && systemctl reload nginx
+
+            echo "Frontend Deployment Completed Successfully!"
